@@ -30,7 +30,8 @@ birth (a city is enough), and gender (it sets the direction of the luck pillars)
    pair such as `庚午` or `Geng Wu`), and only if the source said so: `day_master`, `luck` (in order), `luck_start_age`,
    `zodiac`, `missing`. Never pass the text of the reading.
 2. With an hour, give `tz` and `longitude`; with `luck`, give `gender`.
-3. Report the `verdict`, each pillar in `diffs` (given → correct), and each item in `causes` in one sentence with its `link`.
+3. Start from `summary` (which pillars differ, the clock and solar times used, how many pillars were checked), then each item
+   in `causes` in one sentence with its `link`. Say "all four pillars match" only when `checked` lists all four.
 4. Say what was not checked (`scope`): readings such as strength, favourable elements or structure.
 5. If the tool answers with `error` or `unread`, fix the field it names and call again.
 

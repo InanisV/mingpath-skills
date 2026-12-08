@@ -49,11 +49,14 @@ When someone pastes a chart from ChatGPT, another app or a book:
    `zodiac`, `missing` (elements it called missing). Never pass the text of the reading.
 2. Give the birth details as in step 1. With an hour, the tool needs `tz` (or `tz_hours`) and `longitude`; with `luck`, it needs
    `gender`.
-3. Report the result plainly: the `verdict`, each pillar in `diffs` (given → correct), and for each item in `causes` its
-   `explanation` in one sentence with its `link`. If `verdict` is `match`, say the chart was cast correctly.
+3. Report the result plainly. Start from `summary`: it already says, in the language asked for, which pillars differ, the
+   clock time and the true solar time Mingpath used, and how many pillars were checked. Then each item in `causes` (the
+   `pillars` it explains) in one sentence with its `link`. If `verdict` is `match`, say what was checked (`checked`): "all four
+   pillars match" only when all four were given.
 4. Say what was not checked: readings such as strength, favourable elements or structure (`scope`). Do not judge those
    yourself on Mingpath's behalf.
-5. Offer `chart_link` if it is in the result: it opens the corrected chart.
+5. The corrected chart is in `correct_chart`. `check_page` (when present) opens Mingpath's chart check page, where the person
+   can enter the birth again in the browser; the result carries no link with the birth details in it.
 
 If the tool answers with `error` or `unread`, fix the field it names (for example, write a pillar as two characters) and call
 again; do not drop the field.
