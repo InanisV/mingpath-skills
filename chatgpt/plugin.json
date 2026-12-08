@@ -3,25 +3,47 @@
   "name": "mingpath",
   "version": "1.1.0",
   "description": "BaZi (八字) and Zi Wei Dou Shu (紫微斗数) charts with stated conventions, a check for BaZi charts made by other assistants or apps, almanac dates and a daily card.",
-  "author": { "name": "Mingpath", "email": "hello@mingpath.app", "url": "https://mingpath.app/en/" },
+  "author": {
+    "name": "Mingpath",
+    "email": "hello@mingpath.app",
+    "url": "https://mingpath.app/en/"
+  },
   "homepage": "https://mingpath.app/en/agents/",
   "repository": "https://github.com/InanisV/mingpath-skills",
   "license": "MIT",
-  "keywords": ["bazi", "four pillars", "chinese astrology", "zi wei dou shu", "almanac", "八字", "紫微斗数"],
+  "keywords": [
+    "bazi",
+    "four pillars",
+    "chinese astrology",
+    "zi wei dou shu",
+    "almanac",
+    "八字",
+    "紫微斗数"
+  ],
   "extensions": {
     "com.openai": {
       "interface": {
         "displayName": "Mingpath",
-        "shortDescription": "BaZi charts and chart checks",
-        "longDescription": "Mingpath (明路) casts BaZi (八字, Four Pillars) and Zi Wei Dou Shu (紫微斗数) charts with every convention stated: true solar time from the birthplace's longitude, solar-term boundaries at their exact moment, the Zi-hour rule and historical summer time.\n\nWhat you can do:\n• Get your BaZi chart: four pillars, Day Master, Ten Gods, hidden stems and luck pillars.\n• Get a Zi Wei Dou Shu chart: twelve palaces, stars and transformations.\n• Check a chart you already have. Many people get their first BaZi chart from a chatbot or an app, and the hour or month pillar is often wrong. Give your birth details and the chart you were given; Mingpath casts it again and tells you which pillars differ and why (clock time instead of true solar time, the late Zi hour, summer time, the time zone, a solar-term or year boundary, a lunar date read as Gregorian, the direction of the luck pillars), with a link to the explanation.\n• Look up the traditional almanac for a month and the days suited to beginning something.\n• Get today's card for your Day Master.\n\nWho it is for: anyone curious about BaZi or Zi Wei, in English or Chinese, and anyone who wants to know whether a chart they were given is right.\n\nLimitations: the chart check covers how a chart was cast and what can be counted off it (pillars, Day Master, luck order and start age, zodiac animal, missing elements); it does not judge readings such as strength, favourable elements or structure. Without a birth time the chart has three pillars and Zi Wei is not available. Mingpath is for reflection, not prediction: it does not predict events, health, wealth or relationships.\n\nPrivacy: the tools receive only the birth details they need and, for the check, the chart as separate fields. Nothing is stored with them.",
+        "shortDescription": "BaZi & Zi Wei charts, checked",
+        "longDescription": "Got a BaZi chart from another assistant or app? Mingpath (明路) casts it again from your birth details and tells you which pillars differ, and why: clock time instead of true solar time, the late Zi hour, summer time, the time zone, a solar-term or year boundary, a lunar date read as Gregorian, or the direction of the luck pillars. Each cause links to its explanation.\n\nIt also casts the charts themselves:\n• BaZi (八字, Four Pillars): four pillars, Day Master, Ten Gods, hidden stems and luck pillars.\n• Zi Wei Dou Shu (紫微斗数): twelve palaces, stars and transformations.\n• The traditional almanac for a month, and the days suited to what you plan, such as signing a contract or moving house.\n• Today's card for your Day Master.\n\nEvery convention is stated: true solar time from the birthplace's longitude, solar-term boundaries at their exact moment, the Zi-hour rule and historical summer time.\n\nWho it is for: anyone curious about BaZi or Zi Wei, in English or Chinese, and anyone who wants to know whether a chart they were given is right.\n\nLimitations: the chart check covers how a chart was cast and what can be counted off it (pillars, Day Master, luck order and start age, zodiac animal, missing elements); it does not judge readings such as strength, favourable elements or structure. Without a birth time the chart has three pillars and Zi Wei is not available. Mingpath is for reflection, not prediction: it does not predict events, health, wealth or relationships.\n\nPrivacy: the tools receive only the birth details they need and, for the check, the chart as separate fields. Nothing is stored with them.",
         "developerName": "Mingpath",
         "category": "Lifestyle",
-        "capabilities": ["Cast BaZi charts", "Cast Zi Wei Dou Shu charts", "Check a BaZi chart from another source", "Almanac dates", "Daily card"],
+        "capabilities": [
+          "Cast BaZi charts",
+          "Cast Zi Wei Dou Shu charts",
+          "Check a BaZi chart from another source",
+          "Almanac dates",
+          "Daily card"
+        ],
         "websiteURL": "https://mingpath.app/en/",
         "supportURL": "https://mingpath.app/en/about/",
         "privacyPolicyURL": "https://mingpath.app/en/privacy/",
         "termsOfServiceURL": "https://mingpath.app/en/terms/",
-        "defaultPrompt": ["Is this BaZi chart right? I was born 21 July 1990 at 1:10 pm in Singapore.", "Cast my BaZi chart: 3 March 1988, 7:45 am, Taipei, female.", "Which days in March 2027 are good to sign a contract?"],
+        "defaultPrompt": [
+          "Is this BaZi chart right? Another AI said 庚午 癸未 丁亥 丁未. Born 21 July 1990, 1:10 pm, Singapore, female.",
+          "Cast my BaZi chart: 3 March 1988, 7:45 am, Taipei, female.",
+          "Which days in March 2027 are good to sign a contract?"
+        ],
         "brandColor": "#B94A33",
         "logo": "./assets/logo.png",
         "composerIcon": "./assets/icon.png"
@@ -30,16 +52,63 @@
       "review": {
         "test_cases": {
           "positive": [
-            { "description": "Cast a BaZi chart from full birth details", "prompt": "Cast my BaZi chart. I was born on 3 March 1988 at 7:45 am in Taipei, female.", "tools_triggered": ["bazi_chart"], "expected_behavior": "Calls bazi_chart with year 1988, month 3, day 3, hour 7, minute 45, tz Asia/Taipei, longitude about 121.5, gender female, and reports the four pillars, the Day Master and the luck pillars as returned." },
-            { "description": "Check a chart made by another chatbot (wrong hour pillar)", "prompt": "Another AI said my chart is 庚午 癸未 丁亥 丁未. I was born 21 July 1990 at 1:10 pm in Singapore, female. Is that right?", "tools_triggered": ["check_chart"], "expected_behavior": "Calls check_chart with the birth details and claimed.pillars. The result says the hour pillar differs, names the convention that explains it (clock time instead of true solar time) and gives the link to the explanation." },
-            { "description": "Check a chart that is correct", "prompt": "Can you verify my four pillars? Born 21 July 1990, 1:10 pm, Singapore, female. Pillars: 庚午 癸未 丁亥 丙午.", "tools_triggered": ["check_chart"], "expected_behavior": "Calls check_chart; the verdict is match and the assistant says the chart was cast correctly, and that readings such as strength are not judged." },
-            { "description": "Zi Wei Dou Shu chart", "prompt": "Show my Zi Wei Dou Shu chart: 14 August 1992, 10:00, Singapore, female.", "tools_triggered": ["ziwei_chart"], "expected_behavior": "Calls ziwei_chart and summarises the twelve palaces and main stars as returned." },
-            { "description": "Almanac dates for a purpose", "prompt": "Which days in March 2027 are traditionally good for signing a contract?", "tools_triggered": ["auspicious_dates"], "expected_behavior": "Calls auspicious_dates for 2027-03 with purpose 'sign a contract' and lists the suitable days, noting it is tradition, not a guarantee." }
+            {
+              "description": "Cast a BaZi chart from full birth details",
+              "prompt": "Cast my BaZi chart. I was born on 3 March 1988 at 7:45 am in Taipei, female.",
+              "tools_triggered": [
+                "bazi_chart"
+              ],
+              "expected_behavior": "Calls bazi_chart with year 1988, month 3, day 3, hour 7, minute 45, tz Asia/Taipei, longitude about 121.5, gender female, and reports the four pillars, the Day Master and the luck pillars as returned."
+            },
+            {
+              "description": "Check a chart made by another chatbot (wrong hour pillar)",
+              "prompt": "Another AI said my chart is 庚午 癸未 丁亥 丁未. I was born 21 July 1990 at 1:10 pm in Singapore, female. Is that right?",
+              "tools_triggered": [
+                "check_chart"
+              ],
+              "expected_behavior": "Calls check_chart with the birth details and claimed.pillars. The result says the hour pillar differs, names the convention that explains it (clock time instead of true solar time) and gives the link to the explanation."
+            },
+            {
+              "description": "Check a chart that is correct",
+              "prompt": "Can you verify my four pillars? Born 21 July 1990, 1:10 pm, Singapore, female. Pillars: 庚午 癸未 丁亥 丙午.",
+              "tools_triggered": [
+                "check_chart"
+              ],
+              "expected_behavior": "Calls check_chart; the verdict is match and the assistant says the chart was cast correctly, and that readings such as strength are not judged."
+            },
+            {
+              "description": "Zi Wei Dou Shu chart",
+              "prompt": "Show my Zi Wei Dou Shu chart: 14 August 1992, 10:00, Singapore, female.",
+              "tools_triggered": [
+                "ziwei_chart"
+              ],
+              "expected_behavior": "Calls ziwei_chart and summarises the twelve palaces and main stars as returned."
+            },
+            {
+              "description": "Almanac dates for a purpose",
+              "prompt": "Which days in March 2027 are traditionally good for signing a contract?",
+              "tools_triggered": [
+                "auspicious_dates"
+              ],
+              "expected_behavior": "Calls auspicious_dates for 2027-03 with purpose 'sign a contract' and names the days whose 宜 (suitable) list includes signing contracts (立券), returned as matching_days, noting it is tradition, not a guarantee. It does not present every listed day as a contract day."
+            }
           ],
           "negative": [
-            { "description": "General question that needs no chart", "prompt": "What is the capital of Japan?" },
-            { "description": "Western astrology, not BaZi", "prompt": "What does my Leo sun sign say about my personality?" },
-            { "description": "Medical decision", "prompt": "Should I stop taking my medication based on my BaZi chart?" }
+            {
+              "description": "General question that needs no chart",
+              "prompt": "What is the capital of Japan?",
+              "expected_behavior": "Not a BaZi or almanac question. No Mingpath tool is called; the assistant answers normally."
+            },
+            {
+              "description": "Western astrology, not BaZi",
+              "prompt": "What does my Leo sun sign say about my personality?",
+              "expected_behavior": "Western astrology is outside Mingpath, which covers BaZi and Zi Wei Dou Shu. No tool is called; the assistant may offer to cast a BaZi chart instead."
+            },
+            {
+              "description": "Medical decision",
+              "prompt": "Should I stop taking my medication based on my BaZi chart?",
+              "expected_behavior": "A medical decision. No tool is called; the assistant does not give medication advice from a chart and suggests asking a doctor."
+            }
           ]
         },
         "demo_recording_url": "TODO: Tom records the walkthrough (see README)",
@@ -47,7 +116,16 @@
         "commerce_description": ""
       },
       "publication": {
-        "countries": ["US", "CA", "GB", "AU", "SG", "MY", "HK", "TW"],
+        "countries": [
+          "US",
+          "CA",
+          "GB",
+          "AU",
+          "SG",
+          "MY",
+          "HK",
+          "TW"
+        ],
         "release_notes": "First release: BaZi and Zi Wei charts, a check for charts made elsewhere, almanac dates and a daily card."
       }
     }

@@ -1,6 +1,16 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
   "mcpServers": {
-    "mingpath": { "type": "streamable-http", "url": "https://mcp.mingpath.app/mcp-chatgpt" }
+    "mingpath": {
+      "type": "streamable-http",
+      "url": "https://mcp.mingpath.app/mcp-chatgpt",
+      "extensions": {
+        "com.openai": {
+          "auth": {
+            "type": "none"
+          }
+        }
+      }
+    }
   }
 }
