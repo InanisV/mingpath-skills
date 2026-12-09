@@ -90,7 +90,7 @@
               "tools_triggered": [
                 "auspicious_dates"
               ],
-              "expected_behavior": "Calls auspicious_dates for 2027-03 with purpose 'sign a contract' and names the days whose 宜 (suitable) list includes signing contracts (立券), returned as matching_days, noting it is tradition, not a guarantee. It does not present every listed day as a contract day."
+              "expected_behavior": "Calls auspicious_dates for 2027-03 with purpose 'sign a contract' and names the days returned in matching_days (Yellow-Path days whose 宜 list has 立券 or 交易 and whose 忌 list does not; for March 2027: the 22nd, 25th and 28th), noting it is tradition, not a guarantee. It does not present every good day as a contract day."
             }
           ],
           "negative": [

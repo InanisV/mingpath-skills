@@ -25,6 +25,6 @@ tool result visible on screen. Use only these made-up birth details. Do not ment
 | 0:32–0:58 | Another AI said my chart is 庚午 癸未 丁亥 丁未. I was born 21 July 1990 at 1:10 pm in Singapore, female. Is that right? | Only the hour pillar differs (丁未 given, 丙午 by Mingpath); 1:10 pm clock time is about 11:59 true solar time; the cause is clock time |
 | 0:58–1:18 | Can you verify my four pillars? Born 21 July 1990, 1:10 pm, Singapore, female. Pillars: 庚午 癸未 丁亥 丙午. | "All four pillars match", plus the note that readings such as strength are not checked |
 | 1:18–1:40 | Show my Zi Wei Dou Shu chart: 14 August 1992, 10:00, Singapore, female. | The twelve palaces and the main stars |
-| 1:40–2:00 | Which days in March 2027 are traditionally good for signing a contract? | The contract days (matching_days) and "Not a guarantee of outcome" |
+| 1:40–2:00 | Which days in March 2027 are traditionally good for signing a contract? | The contract days from matching_days (22, 25 and 28 March) and "Not a guarantee of outcome". Record this segment only after Mingpath release with PR #68 is live |
 
 (Script by Big Brother, 2026-12-08.)
