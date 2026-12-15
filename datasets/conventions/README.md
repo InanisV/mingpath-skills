@@ -37,6 +37,17 @@ setting represents that rule on the eight `D` cases (some pillars may still coin
 Mingpath's default is `true_solar` + `keep_day`. The other three settings are shown because other tools use them, not
 because they are wrong.
 
+## Two rows to paste into a comparison
+
+If you are comparing BaZi calculators or chatbots, these two invented births are enough to tell which convention a tool follows. Cast each one in the tool and see which column its chart matches. Both births are made up.
+
+| id | input (Gregorian, clock time, place) | setting A | chart under A (year month day hour) | setting B | chart under B | what changes |
+|---|---|---|---|---|---|---|
+| W01 | 1990-07-21 13:10, Singapore (UTC+8, 103.82°E) | hour from true solar time (11:59) | 庚午 癸未 丁亥 **丙午** | hour from clock time | 庚午 癸未 丁亥 **丁未** | hour pillar |
+| W02 | 1990-03-15 23:20, Taipei (UTC+8, 121.56°E) | late Zi keeps the day | 庚午 己卯 **己卯** 丙子 | day changes at 23:00 | 庚午 己卯 **庚辰** 丙子 | day pillar, and with it the Day Master |
+
+Neither column is the "right" one: they are different conventions, and a tool should say which it uses. To re-run the clock rows yourself see [Re-running it](#re-running-it); all 20 births and four settings are in `cases.csv`.
+
 ## What the set shows
 
 - 10 of the 20 births give the same four pillars under all four settings.
