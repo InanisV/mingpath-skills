@@ -29,8 +29,8 @@ term, with the birth and the term compared at the same instant.
 
 `clock_time` is the wall-clock time and `utc_offset` the offset in force at that moment, summer time included (for
 example `D02`, New York, 03:01 at −04:00). The `true_solar` rows take summer time out as part of the conversion; the
-`clock` rows use the time as read. If your tool removes summer time but does not apply true solar time, it matches
-neither kind of row exactly on the eight `D` cases.
+`clock` rows use the time as read. If your tool removes summer time but does not apply true solar time, neither
+setting represents that rule on the eight `D` cases (some pillars may still coincide).
 
 Mingpath's default is `true_solar` + `keep_day`. The other three settings are shown because other tools use them, not
 because they are wrong.
