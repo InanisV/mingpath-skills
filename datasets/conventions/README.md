@@ -14,6 +14,8 @@ Every birth here is made up. No row describes a real person.
 | `cases.json` | The 20 births, the true solar time for each, and the four pillars under each of the four settings. Also lists, per birth, which pillars depend on the setting. |
 | `cases.csv` | The same as a flat table: 80 rows (20 births × 4 settings). |
 | `observed/chatgpt-free-2026-12-09.csv` | The pillars ChatGPT (free version) returned for 18 of these births on 2026-12-09, one question per birth, no convention named in the question. |
+| `verify_clock.mjs` | Re-computes the two `clock` rows with the open-source lunar-javascript library and compares them with `cases.csv`. |
+| `img/` | A picture of worked example W01 (Singapore, clock 13:10, true solar time 11:59). |
 
 ## The two conventions that vary
 
@@ -72,9 +74,18 @@ produce the `clock` rows.
 Expected pillars: 庚午 己卯 己卯 丙子 (year, month, day, hour). With `"zi_rule": 1` the day pillar becomes 庚辰 and the
 other three stay the same. `gender` does not affect the four pillars.
 
-**The two `clock` rows** need a calculator that lets you turn true solar time off; feed it `clock_time` as it stands.
-The script that generated these files is not public, so those rows are a reference to compare against, not something
-this repository can re-run for you.
+**Re-run the two `clock` rows with `verify_clock.mjs`.** It depends only on the open-source
+[lunar-javascript](https://github.com/6tail/lunar-javascript) library, feeds it `clock_time` as it stands, and compares
+all four pillars: `late_zi = keep_day` against the library's sect 2, `next_day` against sect 1.
+
+```
+npm install lunar-javascript
+node verify_clock.mjs
+```
+
+It should print `20 of 20 rows the same` for each rule (checked with lunar-javascript 1.7.8). Any other calculator
+that lets you turn true solar time off can be compared the same way. The script that generated these files is not
+public; this one only checks them.
 
 **Checking another chart**: pass the birth and that chart's pillars to the `check_chart` tool. It names the convention
 that explains each difference, or says that none does.
