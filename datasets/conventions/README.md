@@ -74,12 +74,12 @@ produce the `clock` rows.
 Expected pillars: 庚午 己卯 己卯 丙子 (year, month, day, hour). With `"zi_rule": 1` the day pillar becomes 庚辰 and the
 other three stay the same. `gender` does not affect the four pillars.
 
-**Re-run the two `clock` rows with `verify_clock.mjs`.** It depends only on the open-source
+**Re-run the two clock-time settings for each of the 20 cases with `verify_clock.mjs`.** It depends only on the open-source
 [lunar-javascript](https://github.com/6tail/lunar-javascript) library, feeds it `clock_time` as it stands, and compares
 all four pillars: `late_zi = keep_day` against the library's sect 2, `next_day` against sect 1.
 
 ```
-npm install lunar-javascript
+npm install lunar-javascript@1.7.8
 node verify_clock.mjs
 ```
 

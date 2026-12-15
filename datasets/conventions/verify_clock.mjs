@@ -1,5 +1,5 @@
-// Re-computes the two `clock` rows of cases.csv with the open-source lunar-javascript library (6tail, MIT).
-//   npm install lunar-javascript
+// Re-computes the two clock-time settings for each of the 20 cases in cases.csv with the open-source lunar-javascript library (6tail, MIT).
+//   npm install lunar-javascript@1.7.8
 //   node verify_clock.mjs            (run in this folder, or pass the path to cases.csv)
 // late_zi = keep_day is lunar-javascript's sect 2, late_zi = next_day is sect 1. `clock_time` is used as it stands.
 import { readFileSync } from 'node:fs';
@@ -24,4 +24,4 @@ for (const line of lines) {
   if (got === want) t[0]++; else console.log(`differs  ${r[col.id]} ${r[col.late_zi]}: lunar-javascript ${got} | file ${want}`);
 }
 for (const [rule, [same, all]] of Object.entries(tally)) console.log(`clock + ${rule}: ${same} of ${all} rows the same`);
-if (Object.values(tally).some(([same, all]) => same !== all)) process.exit(1);
+if (Object.values(tally).some(([same, all]) => same !== all || all !== 20)) process.exit(1); // the file holds 20 cases per rule
