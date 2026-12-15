@@ -8,6 +8,12 @@ for BaZi charts made by other assistants or apps, and almanac dates, through the
 |---|---|
 | [`skills/mingpath`](skills/mingpath/SKILL.md) | Collect birth details once, call the right tool, check a pasted chart field by field, explain results with their conventions, and hand over a link for a full question. |
 
+## Dataset
+
+[`datasets/conventions`](datasets/conventions/README.md): twenty invented births cast under four combinations of two chart
+conventions (true solar time or clock time; whether the late Zi hour changes the day). Public domain (CC0). Use it to check a
+calculator, a library or an assistant against stated rules.
+
 ## Install
 
 - **Claude (apps)**: download `skills/mingpath` as a folder (or zip it) and upload it under Settings → Capabilities → Skills,

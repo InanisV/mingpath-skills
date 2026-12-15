@@ -1,0 +1,1068 @@
+{
+ "name": "Mingpath BaZi conventions set",
+ "version": "0.1.0",
+ "generated": "2026-12-15",
+ "engine_commit": "8c21b46",
+ "licence": "CC0-1.0",
+ "all_births_invented": true,
+ "settings": {
+  "hour_from": {
+   "true_solar": "hour and day pillars from true solar time at the birthplace (longitude correction plus the equation of time)",
+   "clock": "hour and day pillars from the clock time on the record"
+  },
+  "late_zi": {
+   "keep_day": "a birth from 23:00 to 23:59 keeps the day pillar; the hour stem is taken from the next day",
+   "next_day": "the day pillar changes at 23:00"
+  },
+  "fixed": "year pillar changes at Lichun, month pillar at each jie term, both compared at the same instant; Gregorian input; summer time removed before charting"
+ },
+ "mingpath_default": {
+  "hour_from": "true_solar",
+  "late_zi": "keep_day"
+ },
+ "cases": [
+  {
+   "id": "Z01",
+   "invented": true,
+   "date": "1990-03-15",
+   "clock_time": "22:59",
+   "utc_offset": "+08:00",
+   "place": "Singapore",
+   "longitude": 103.85,
+   "true_solar_time": "21:44",
+   "solar_offset_minutes": -74.3,
+   "equation_of_time_minutes": -9.7,
+   "charts": [
+    {
+     "hour_from": "true_solar",
+     "late_zi": "keep_day",
+     "year": "庚午",
+     "month": "己卯",
+     "day": "己卯",
+     "hour": "乙亥",
+     "day_master": "己"
+    },
+    {
+     "hour_from": "true_solar",
+     "late_zi": "next_day",
+     "year": "庚午",
+     "month": "己卯",
+     "day": "己卯",
+     "hour": "乙亥",
+     "day_master": "己"
+    },
+    {
+     "hour_from": "clock",
+     "late_zi": "keep_day",
+     "year": "庚午",
+     "month": "己卯",
+     "day": "己卯",
+     "hour": "乙亥",
+     "day_master": "己"
+    },
+    {
+     "hour_from": "clock",
+     "late_zi": "next_day",
+     "year": "庚午",
+     "month": "己卯",
+     "day": "己卯",
+     "hour": "乙亥",
+     "day_master": "己"
+    }
+   ],
+   "pillars_that_depend_on_the_setting": []
+  },
+  {
+   "id": "Z02",
+   "invented": true,
+   "date": "1990-03-15",
+   "clock_time": "23:01",
+   "utc_offset": "+08:00",
+   "place": "Singapore",
+   "longitude": 103.85,
+   "true_solar_time": "21:46",
+   "solar_offset_minutes": -74.3,
+   "equation_of_time_minutes": -9.7,
+   "charts": [
+    {
+     "hour_from": "true_solar",
+     "late_zi": "keep_day",
+     "year": "庚午",
+     "month": "己卯",
+     "day": "己卯",
+     "hour": "乙亥",
+     "day_master": "己"
+    },
+    {
+     "hour_from": "true_solar",
+     "late_zi": "next_day",
+     "year": "庚午",
+     "month": "己卯",
+     "day": "己卯",
+     "hour": "乙亥",
+     "day_master": "己"
+    },
+    {
+     "hour_from": "clock",
+     "late_zi": "keep_day",
+     "year": "庚午",
+     "month": "己卯",
+     "day": "己卯",
+     "hour": "丙子",
+     "day_master": "己"
+    },
+    {
+     "hour_from": "clock",
+     "late_zi": "next_day",
+     "year": "庚午",
+     "month": "己卯",
+     "day": "庚辰",
+     "hour": "丙子",
+     "day_master": "庚"
+    }
+   ],
+   "pillars_that_depend_on_the_setting": [
+    "day",
+    "hour"
+   ]
+  },
+  {
+   "id": "Z03",
+   "invented": true,
+   "date": "1990-03-15",
+   "clock_time": "23:59",
+   "utc_offset": "+08:00",
+   "place": "Singapore",
+   "longitude": 103.85,
+   "true_solar_time": "22:44",
+   "solar_offset_minutes": -74.3,
+   "equation_of_time_minutes": -9.7,
+   "charts": [
+    {
+     "hour_from": "true_solar",
+     "late_zi": "keep_day",
+     "year": "庚午",
+     "month": "己卯",
+     "day": "己卯",
+     "hour": "乙亥",
+     "day_master": "己"
+    },
+    {
+     "hour_from": "true_solar",
+     "late_zi": "next_day",
+     "year": "庚午",
+     "month": "己卯",
+     "day": "己卯",
+     "hour": "乙亥",
+     "day_master": "己"
+    },
+    {
+     "hour_from": "clock",
+     "late_zi": "keep_day",
+     "year": "庚午",
+     "month": "己卯",
+     "day": "己卯",
+     "hour": "丙子",
+     "day_master": "己"
+    },
+    {
+     "hour_from": "clock",
+     "late_zi": "next_day",
+     "year": "庚午",
+     "month": "己卯",
+     "day": "庚辰",
+     "hour": "丙子",
+     "day_master": "庚"
+    }
+   ],
+   "pillars_that_depend_on_the_setting": [
+    "day",
+    "hour"
+   ]
+  },
+  {
+   "id": "Z04",
+   "invented": true,
+   "date": "1990-03-16",
+   "clock_time": "00:01",
+   "utc_offset": "+08:00",
+   "place": "Singapore",
+   "longitude": 103.85,
+   "true_solar_time": "22:47",
+   "solar_offset_minutes": -74,
+   "equation_of_time_minutes": -9.4,
+   "charts": [
+    {
+     "hour_from": "true_solar",
+     "late_zi": "keep_day",
+     "year": "庚午",
+     "month": "己卯",
+     "day": "己卯",
+     "hour": "乙亥",
+     "day_master": "己"
+    },
+    {
+     "hour_from": "true_solar",
+     "late_zi": "next_day",
+     "year": "庚午",
+     "month": "己卯",
+     "day": "己卯",
+     "hour": "乙亥",
+     "day_master": "己"
+    },
+    {
+     "hour_from": "clock",
+     "late_zi": "keep_day",
+     "year": "庚午",
+     "month": "己卯",
+     "day": "庚辰",
+     "hour": "丙子",
+     "day_master": "庚"
+    },
+    {
+     "hour_from": "clock",
+     "late_zi": "next_day",
+     "year": "庚午",
+     "month": "己卯",
+     "day": "庚辰",
+     "hour": "丙子",
+     "day_master": "庚"
+    }
+   ],
+   "pillars_that_depend_on_the_setting": [
+    "day",
+    "hour"
+   ]
+  },
+  {
+   "id": "S01",
+   "invented": true,
+   "date": "2024-02-03",
+   "clock_time": "12:00",
+   "utc_offset": "+08:00",
+   "place": "Beijing",
+   "longitude": 116.4,
+   "true_solar_time": "11:31",
+   "solar_offset_minutes": -28.4,
+   "equation_of_time_minutes": -14,
+   "charts": [
+    {
+     "hour_from": "true_solar",
+     "late_zi": "keep_day",
+     "year": "癸卯",
+     "month": "乙丑",
+     "day": "丁酉",
+     "hour": "丙午",
+     "day_master": "丁"
+    },
+    {
+     "hour_from": "true_solar",
+     "late_zi": "next_day",
+     "year": "癸卯",
+     "month": "乙丑",
+     "day": "丁酉",
+     "hour": "丙午",
+     "day_master": "丁"
+    },
+    {
+     "hour_from": "clock",
+     "late_zi": "keep_day",
+     "year": "癸卯",
+     "month": "乙丑",
+     "day": "丁酉",
+     "hour": "丙午",
+     "day_master": "丁"
+    },
+    {
+     "hour_from": "clock",
+     "late_zi": "next_day",
+     "year": "癸卯",
+     "month": "乙丑",
+     "day": "丁酉",
+     "hour": "丙午",
+     "day_master": "丁"
+    }
+   ],
+   "pillars_that_depend_on_the_setting": []
+  },
+  {
+   "id": "S04",
+   "invented": true,
+   "date": "2024-03-06",
+   "clock_time": "12:00",
+   "utc_offset": "+08:00",
+   "place": "Shanghai",
+   "longitude": 121.47,
+   "true_solar_time": "11:54",
+   "solar_offset_minutes": -5.9,
+   "equation_of_time_minutes": -11.8,
+   "charts": [
+    {
+     "hour_from": "true_solar",
+     "late_zi": "keep_day",
+     "year": "甲辰",
+     "month": "丁卯",
+     "day": "己巳",
+     "hour": "庚午",
+     "day_master": "己"
+    },
+    {
+     "hour_from": "true_solar",
+     "late_zi": "next_day",
+     "year": "甲辰",
+     "month": "丁卯",
+     "day": "己巳",
+     "hour": "庚午",
+     "day_master": "己"
+    },
+    {
+     "hour_from": "clock",
+     "late_zi": "keep_day",
+     "year": "甲辰",
+     "month": "丁卯",
+     "day": "己巳",
+     "hour": "庚午",
+     "day_master": "己"
+    },
+    {
+     "hour_from": "clock",
+     "late_zi": "next_day",
+     "year": "甲辰",
+     "month": "丁卯",
+     "day": "己巳",
+     "hour": "庚午",
+     "day_master": "己"
+    }
+   ],
+   "pillars_that_depend_on_the_setting": []
+  },
+  {
+   "id": "T01",
+   "invented": true,
+   "date": "1992-01-18",
+   "clock_time": "14:30",
+   "utc_offset": "+05:45",
+   "place": "Kathmandu",
+   "longitude": 85.32,
+   "true_solar_time": "14:15",
+   "solar_offset_minutes": -14,
+   "equation_of_time_minutes": -10.3,
+   "charts": [
+    {
+     "hour_from": "true_solar",
+     "late_zi": "keep_day",
+     "year": "辛未",
+     "month": "辛丑",
+     "day": "癸巳",
+     "hour": "己未",
+     "day_master": "癸"
+    },
+    {
+     "hour_from": "true_solar",
+     "late_zi": "next_day",
+     "year": "辛未",
+     "month": "辛丑",
+     "day": "癸巳",
+     "hour": "己未",
+     "day_master": "癸"
+    },
+    {
+     "hour_from": "clock",
+     "late_zi": "keep_day",
+     "year": "辛未",
+     "month": "辛丑",
+     "day": "癸巳",
+     "hour": "己未",
+     "day_master": "癸"
+    },
+    {
+     "hour_from": "clock",
+     "late_zi": "next_day",
+     "year": "辛未",
+     "month": "辛丑",
+     "day": "癸巳",
+     "hour": "己未",
+     "day_master": "癸"
+    }
+   ],
+   "pillars_that_depend_on_the_setting": []
+  },
+  {
+   "id": "T02",
+   "invented": true,
+   "date": "1992-01-18",
+   "clock_time": "14:30",
+   "utc_offset": "-03:30",
+   "place": "St. John's",
+   "longitude": -52.71,
+   "true_solar_time": "14:18",
+   "solar_offset_minutes": -11.1,
+   "equation_of_time_minutes": -10.3,
+   "charts": [
+    {
+     "hour_from": "true_solar",
+     "late_zi": "keep_day",
+     "year": "辛未",
+     "month": "辛丑",
+     "day": "癸巳",
+     "hour": "己未",
+     "day_master": "癸"
+    },
+    {
+     "hour_from": "true_solar",
+     "late_zi": "next_day",
+     "year": "辛未",
+     "month": "辛丑",
+     "day": "癸巳",
+     "hour": "己未",
+     "day_master": "癸"
+    },
+    {
+     "hour_from": "clock",
+     "late_zi": "keep_day",
+     "year": "辛未",
+     "month": "辛丑",
+     "day": "癸巳",
+     "hour": "己未",
+     "day_master": "癸"
+    },
+    {
+     "hour_from": "clock",
+     "late_zi": "next_day",
+     "year": "辛未",
+     "month": "辛丑",
+     "day": "癸巳",
+     "hour": "己未",
+     "day_master": "癸"
+    }
+   ],
+   "pillars_that_depend_on_the_setting": []
+  },
+  {
+   "id": "T03",
+   "invented": true,
+   "date": "1992-01-18",
+   "clock_time": "14:30",
+   "utc_offset": "+13:00",
+   "place": "Auckland",
+   "longitude": 174.76,
+   "true_solar_time": "12:58",
+   "solar_offset_minutes": -91.3,
+   "equation_of_time_minutes": -10.3,
+   "charts": [
+    {
+     "hour_from": "true_solar",
+     "late_zi": "keep_day",
+     "year": "辛未",
+     "month": "辛丑",
+     "day": "癸巳",
+     "hour": "戊午",
+     "day_master": "癸"
+    },
+    {
+     "hour_from": "true_solar",
+     "late_zi": "next_day",
+     "year": "辛未",
+     "month": "辛丑",
+     "day": "癸巳",
+     "hour": "戊午",
+     "day_master": "癸"
+    },
+    {
+     "hour_from": "clock",
+     "late_zi": "keep_day",
+     "year": "辛未",
+     "month": "辛丑",
+     "day": "癸巳",
+     "hour": "己未",
+     "day_master": "癸"
+    },
+    {
+     "hour_from": "clock",
+     "late_zi": "next_day",
+     "year": "辛未",
+     "month": "辛丑",
+     "day": "癸巳",
+     "hour": "己未",
+     "day_master": "癸"
+    }
+   ],
+   "pillars_that_depend_on_the_setting": [
+    "hour"
+   ]
+  },
+  {
+   "id": "T04",
+   "invented": true,
+   "date": "1992-01-18",
+   "clock_time": "14:30",
+   "utc_offset": "+09:00",
+   "place": "Tokyo",
+   "longitude": 139.69,
+   "true_solar_time": "14:38",
+   "solar_offset_minutes": 8.5,
+   "equation_of_time_minutes": -10.3,
+   "charts": [
+    {
+     "hour_from": "true_solar",
+     "late_zi": "keep_day",
+     "year": "辛未",
+     "month": "辛丑",
+     "day": "癸巳",
+     "hour": "己未",
+     "day_master": "癸"
+    },
+    {
+     "hour_from": "true_solar",
+     "late_zi": "next_day",
+     "year": "辛未",
+     "month": "辛丑",
+     "day": "癸巳",
+     "hour": "己未",
+     "day_master": "癸"
+    },
+    {
+     "hour_from": "clock",
+     "late_zi": "keep_day",
+     "year": "辛未",
+     "month": "辛丑",
+     "day": "癸巳",
+     "hour": "己未",
+     "day_master": "癸"
+    },
+    {
+     "hour_from": "clock",
+     "late_zi": "next_day",
+     "year": "辛未",
+     "month": "辛丑",
+     "day": "癸巳",
+     "hour": "己未",
+     "day_master": "癸"
+    }
+   ],
+   "pillars_that_depend_on_the_setting": []
+  },
+  {
+   "id": "D01",
+   "invented": true,
+   "date": "2024-03-10",
+   "clock_time": "01:59",
+   "utc_offset": "-05:00",
+   "place": "New York",
+   "longitude": -74,
+   "true_solar_time": "01:52",
+   "solar_offset_minutes": -6.8,
+   "equation_of_time_minutes": -10.8,
+   "charts": [
+    {
+     "hour_from": "true_solar",
+     "late_zi": "keep_day",
+     "year": "甲辰",
+     "month": "丁卯",
+     "day": "癸酉",
+     "hour": "癸丑",
+     "day_master": "癸"
+    },
+    {
+     "hour_from": "true_solar",
+     "late_zi": "next_day",
+     "year": "甲辰",
+     "month": "丁卯",
+     "day": "癸酉",
+     "hour": "癸丑",
+     "day_master": "癸"
+    },
+    {
+     "hour_from": "clock",
+     "late_zi": "keep_day",
+     "year": "甲辰",
+     "month": "丁卯",
+     "day": "癸酉",
+     "hour": "癸丑",
+     "day_master": "癸"
+    },
+    {
+     "hour_from": "clock",
+     "late_zi": "next_day",
+     "year": "甲辰",
+     "month": "丁卯",
+     "day": "癸酉",
+     "hour": "癸丑",
+     "day_master": "癸"
+    }
+   ],
+   "pillars_that_depend_on_the_setting": []
+  },
+  {
+   "id": "D02",
+   "invented": true,
+   "date": "2024-03-10",
+   "clock_time": "03:01",
+   "utc_offset": "-04:00",
+   "place": "New York",
+   "longitude": -74,
+   "true_solar_time": "01:54",
+   "solar_offset_minutes": -66.8,
+   "equation_of_time_minutes": -10.8,
+   "charts": [
+    {
+     "hour_from": "true_solar",
+     "late_zi": "keep_day",
+     "year": "甲辰",
+     "month": "丁卯",
+     "day": "癸酉",
+     "hour": "癸丑",
+     "day_master": "癸"
+    },
+    {
+     "hour_from": "true_solar",
+     "late_zi": "next_day",
+     "year": "甲辰",
+     "month": "丁卯",
+     "day": "癸酉",
+     "hour": "癸丑",
+     "day_master": "癸"
+    },
+    {
+     "hour_from": "clock",
+     "late_zi": "keep_day",
+     "year": "甲辰",
+     "month": "丁卯",
+     "day": "癸酉",
+     "hour": "甲寅",
+     "day_master": "癸"
+    },
+    {
+     "hour_from": "clock",
+     "late_zi": "next_day",
+     "year": "甲辰",
+     "month": "丁卯",
+     "day": "癸酉",
+     "hour": "甲寅",
+     "day_master": "癸"
+    }
+   ],
+   "pillars_that_depend_on_the_setting": [
+    "hour"
+   ]
+  },
+  {
+   "id": "D03",
+   "invented": true,
+   "date": "2024-11-03",
+   "clock_time": "01:30",
+   "utc_offset": "-04:00",
+   "place": "New York",
+   "longitude": -74,
+   "true_solar_time": "00:50",
+   "solar_offset_minutes": -39.7,
+   "equation_of_time_minutes": 16.3,
+   "charts": [
+    {
+     "hour_from": "true_solar",
+     "late_zi": "keep_day",
+     "year": "甲辰",
+     "month": "甲戌",
+     "day": "辛未",
+     "hour": "戊子",
+     "day_master": "辛"
+    },
+    {
+     "hour_from": "true_solar",
+     "late_zi": "next_day",
+     "year": "甲辰",
+     "month": "甲戌",
+     "day": "辛未",
+     "hour": "戊子",
+     "day_master": "辛"
+    },
+    {
+     "hour_from": "clock",
+     "late_zi": "keep_day",
+     "year": "甲辰",
+     "month": "甲戌",
+     "day": "辛未",
+     "hour": "己丑",
+     "day_master": "辛"
+    },
+    {
+     "hour_from": "clock",
+     "late_zi": "next_day",
+     "year": "甲辰",
+     "month": "甲戌",
+     "day": "辛未",
+     "hour": "己丑",
+     "day_master": "辛"
+    }
+   ],
+   "pillars_that_depend_on_the_setting": [
+    "hour"
+   ]
+  },
+  {
+   "id": "D04",
+   "invented": true,
+   "date": "2024-11-03",
+   "clock_time": "01:30",
+   "utc_offset": "-05:00",
+   "place": "New York",
+   "longitude": -74,
+   "true_solar_time": "01:50",
+   "solar_offset_minutes": 20.3,
+   "equation_of_time_minutes": 16.3,
+   "charts": [
+    {
+     "hour_from": "true_solar",
+     "late_zi": "keep_day",
+     "year": "甲辰",
+     "month": "甲戌",
+     "day": "辛未",
+     "hour": "己丑",
+     "day_master": "辛"
+    },
+    {
+     "hour_from": "true_solar",
+     "late_zi": "next_day",
+     "year": "甲辰",
+     "month": "甲戌",
+     "day": "辛未",
+     "hour": "己丑",
+     "day_master": "辛"
+    },
+    {
+     "hour_from": "clock",
+     "late_zi": "keep_day",
+     "year": "甲辰",
+     "month": "甲戌",
+     "day": "辛未",
+     "hour": "己丑",
+     "day_master": "辛"
+    },
+    {
+     "hour_from": "clock",
+     "late_zi": "next_day",
+     "year": "甲辰",
+     "month": "甲戌",
+     "day": "辛未",
+     "hour": "己丑",
+     "day_master": "辛"
+    }
+   ],
+   "pillars_that_depend_on_the_setting": []
+  },
+  {
+   "id": "D05",
+   "invented": true,
+   "date": "2024-03-31",
+   "clock_time": "00:59",
+   "utc_offset": "+00:00",
+   "place": "London",
+   "longitude": -0.13,
+   "true_solar_time": "00:54",
+   "solar_offset_minutes": -4.9,
+   "equation_of_time_minutes": -4.3,
+   "charts": [
+    {
+     "hour_from": "true_solar",
+     "late_zi": "keep_day",
+     "year": "甲辰",
+     "month": "丁卯",
+     "day": "甲午",
+     "hour": "甲子",
+     "day_master": "甲"
+    },
+    {
+     "hour_from": "true_solar",
+     "late_zi": "next_day",
+     "year": "甲辰",
+     "month": "丁卯",
+     "day": "甲午",
+     "hour": "甲子",
+     "day_master": "甲"
+    },
+    {
+     "hour_from": "clock",
+     "late_zi": "keep_day",
+     "year": "甲辰",
+     "month": "丁卯",
+     "day": "甲午",
+     "hour": "甲子",
+     "day_master": "甲"
+    },
+    {
+     "hour_from": "clock",
+     "late_zi": "next_day",
+     "year": "甲辰",
+     "month": "丁卯",
+     "day": "甲午",
+     "hour": "甲子",
+     "day_master": "甲"
+    }
+   ],
+   "pillars_that_depend_on_the_setting": []
+  },
+  {
+   "id": "D06",
+   "invented": true,
+   "date": "2024-03-31",
+   "clock_time": "02:01",
+   "utc_offset": "+01:00",
+   "place": "London",
+   "longitude": -0.13,
+   "true_solar_time": "00:56",
+   "solar_offset_minutes": -64.9,
+   "equation_of_time_minutes": -4.3,
+   "charts": [
+    {
+     "hour_from": "true_solar",
+     "late_zi": "keep_day",
+     "year": "甲辰",
+     "month": "丁卯",
+     "day": "甲午",
+     "hour": "甲子",
+     "day_master": "甲"
+    },
+    {
+     "hour_from": "true_solar",
+     "late_zi": "next_day",
+     "year": "甲辰",
+     "month": "丁卯",
+     "day": "甲午",
+     "hour": "甲子",
+     "day_master": "甲"
+    },
+    {
+     "hour_from": "clock",
+     "late_zi": "keep_day",
+     "year": "甲辰",
+     "month": "丁卯",
+     "day": "甲午",
+     "hour": "乙丑",
+     "day_master": "甲"
+    },
+    {
+     "hour_from": "clock",
+     "late_zi": "next_day",
+     "year": "甲辰",
+     "month": "丁卯",
+     "day": "甲午",
+     "hour": "乙丑",
+     "day_master": "甲"
+    }
+   ],
+   "pillars_that_depend_on_the_setting": [
+    "hour"
+   ]
+  },
+  {
+   "id": "D07",
+   "invented": true,
+   "date": "2024-10-27",
+   "clock_time": "01:30",
+   "utc_offset": "+01:00",
+   "place": "London",
+   "longitude": -0.13,
+   "true_solar_time": "00:45",
+   "solar_offset_minutes": -44.1,
+   "equation_of_time_minutes": 16.4,
+   "charts": [
+    {
+     "hour_from": "true_solar",
+     "late_zi": "keep_day",
+     "year": "甲辰",
+     "month": "甲戌",
+     "day": "甲子",
+     "hour": "甲子",
+     "day_master": "甲"
+    },
+    {
+     "hour_from": "true_solar",
+     "late_zi": "next_day",
+     "year": "甲辰",
+     "month": "甲戌",
+     "day": "甲子",
+     "hour": "甲子",
+     "day_master": "甲"
+    },
+    {
+     "hour_from": "clock",
+     "late_zi": "keep_day",
+     "year": "甲辰",
+     "month": "甲戌",
+     "day": "甲子",
+     "hour": "乙丑",
+     "day_master": "甲"
+    },
+    {
+     "hour_from": "clock",
+     "late_zi": "next_day",
+     "year": "甲辰",
+     "month": "甲戌",
+     "day": "甲子",
+     "hour": "乙丑",
+     "day_master": "甲"
+    }
+   ],
+   "pillars_that_depend_on_the_setting": [
+    "hour"
+   ]
+  },
+  {
+   "id": "D08",
+   "invented": true,
+   "date": "2024-10-27",
+   "clock_time": "01:30",
+   "utc_offset": "+00:00",
+   "place": "London",
+   "longitude": -0.13,
+   "true_solar_time": "01:45",
+   "solar_offset_minutes": 15.9,
+   "equation_of_time_minutes": 16.4,
+   "charts": [
+    {
+     "hour_from": "true_solar",
+     "late_zi": "keep_day",
+     "year": "甲辰",
+     "month": "甲戌",
+     "day": "甲子",
+     "hour": "乙丑",
+     "day_master": "甲"
+    },
+    {
+     "hour_from": "true_solar",
+     "late_zi": "next_day",
+     "year": "甲辰",
+     "month": "甲戌",
+     "day": "甲子",
+     "hour": "乙丑",
+     "day_master": "甲"
+    },
+    {
+     "hour_from": "clock",
+     "late_zi": "keep_day",
+     "year": "甲辰",
+     "month": "甲戌",
+     "day": "甲子",
+     "hour": "乙丑",
+     "day_master": "甲"
+    },
+    {
+     "hour_from": "clock",
+     "late_zi": "next_day",
+     "year": "甲辰",
+     "month": "甲戌",
+     "day": "甲子",
+     "hour": "乙丑",
+     "day_master": "甲"
+    }
+   ],
+   "pillars_that_depend_on_the_setting": []
+  },
+  {
+   "id": "W01",
+   "invented": true,
+   "date": "1990-07-21",
+   "clock_time": "13:10",
+   "utc_offset": "+08:00",
+   "place": "Singapore",
+   "longitude": 103.82,
+   "true_solar_time": "11:59",
+   "solar_offset_minutes": -70.8,
+   "equation_of_time_minutes": -6.1,
+   "charts": [
+    {
+     "hour_from": "true_solar",
+     "late_zi": "keep_day",
+     "year": "庚午",
+     "month": "癸未",
+     "day": "丁亥",
+     "hour": "丙午",
+     "day_master": "丁"
+    },
+    {
+     "hour_from": "true_solar",
+     "late_zi": "next_day",
+     "year": "庚午",
+     "month": "癸未",
+     "day": "丁亥",
+     "hour": "丙午",
+     "day_master": "丁"
+    },
+    {
+     "hour_from": "clock",
+     "late_zi": "keep_day",
+     "year": "庚午",
+     "month": "癸未",
+     "day": "丁亥",
+     "hour": "丁未",
+     "day_master": "丁"
+    },
+    {
+     "hour_from": "clock",
+     "late_zi": "next_day",
+     "year": "庚午",
+     "month": "癸未",
+     "day": "丁亥",
+     "hour": "丁未",
+     "day_master": "丁"
+    }
+   ],
+   "pillars_that_depend_on_the_setting": [
+    "hour"
+   ]
+  },
+  {
+   "id": "W02",
+   "invented": true,
+   "date": "1990-03-15",
+   "clock_time": "23:20",
+   "utc_offset": "+08:00",
+   "place": "Taipei",
+   "longitude": 121.56,
+   "true_solar_time": "23:16",
+   "solar_offset_minutes": -3.4,
+   "equation_of_time_minutes": -9.7,
+   "charts": [
+    {
+     "hour_from": "true_solar",
+     "late_zi": "keep_day",
+     "year": "庚午",
+     "month": "己卯",
+     "day": "己卯",
+     "hour": "丙子",
+     "day_master": "己"
+    },
+    {
+     "hour_from": "true_solar",
+     "late_zi": "next_day",
+     "year": "庚午",
+     "month": "己卯",
+     "day": "庚辰",
+     "hour": "丙子",
+     "day_master": "庚"
+    },
+    {
+     "hour_from": "clock",
+     "late_zi": "keep_day",
+     "year": "庚午",
+     "month": "己卯",
+     "day": "己卯",
+     "hour": "丙子",
+     "day_master": "己"
+    },
+    {
+     "hour_from": "clock",
+     "late_zi": "next_day",
+     "year": "庚午",
+     "month": "己卯",
+     "day": "庚辰",
+     "hour": "丙子",
+     "day_master": "庚"
+    }
+   ],
+   "pillars_that_depend_on_the_setting": [
+    "day"
+   ]
+  }
+ ]
+}
