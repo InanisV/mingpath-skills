@@ -8,13 +8,13 @@
  "settings": {
   "hour_from": {
    "true_solar": "hour and day pillars from true solar time at the birthplace (longitude correction plus the equation of time)",
-   "clock": "hour and day pillars from the clock time on the record"
+   "clock": "hour and day pillars from the clock time exactly as read off the record, including any summer time in force"
   },
   "late_zi": {
    "keep_day": "a birth from 23:00 to 23:59 keeps the day pillar; the hour stem is taken from the next day",
    "next_day": "the day pillar changes at 23:00"
   },
-  "fixed": "year pillar changes at Lichun, month pillar at each jie term, both compared at the same instant; Gregorian input; summer time removed before charting"
+  "fixed": "year pillar changes at Lichun, month pillar at each jie term, both compared at the same instant; Gregorian input. utc_offset is the offset in force at the birth, summer time included; the true_solar rows remove it as part of the conversion, the clock rows do not"
  },
  "mingpath_default": {
   "hour_from": "true_solar",
