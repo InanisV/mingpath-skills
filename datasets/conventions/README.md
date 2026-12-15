@@ -39,14 +39,14 @@ because they are wrong.
 
 ## Two rows to paste into a comparison
 
-If you are comparing BaZi calculators or chatbots, these two invented births are enough to tell which convention a tool follows. Cast each one in the tool and see which column its chart matches. Both births are made up.
+Use these two fictional cases to test two specific charting conventions. W01 checks clock time versus true solar time; W02 checks whether the day changes at 23:00. See which result each calculator matches, if either.
 
 | id | input (Gregorian, clock time, place) | setting A | chart under A (year month day hour) | setting B | chart under B | what changes |
 |---|---|---|---|---|---|---|
 | W01 | 1990-07-21 13:10, Singapore (UTC+8, 103.82°E) | hour from true solar time (11:59) | 庚午 癸未 丁亥 **丙午** | hour from clock time | 庚午 癸未 丁亥 **丁未** | hour pillar |
 | W02 | 1990-03-15 23:20, Taipei (UTC+8, 121.56°E) | late Zi keeps the day | 庚午 己卯 **己卯** 丙子 | day changes at 23:00 | 庚午 己卯 **庚辰** 丙子 | day pillar, and with it the Day Master |
 
-Neither column is the "right" one: they are different conventions, and a tool should say which it uses. To re-run the clock rows yourself see [Re-running it](#re-running-it); all 20 births and four settings are in `cases.csv`.
+Neither column is the "right" one: they are different conventions, and a tool should say which it uses. See [Re-running it](#re-running-it) for both the clock-time script and the true-solar-time MCP instructions; all 20 births and four settings are in `cases.csv`.
 
 ## What the set shows
 
