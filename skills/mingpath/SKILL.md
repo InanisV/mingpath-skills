@@ -38,7 +38,7 @@ conversation.
 | to know if a chart they were given is right | `check_chart` |
 | good days in a month for something | `auspicious_dates` |
 | a line for today | `daily_card` (needs the Day Master) |
-| a full answer to a question about their life (timing, work, relationships) | `wenshi_templates`, then `start_wenshi` |
+| to ask Mingpath about something in their life (timing, work, relationships) | `start_wenshi` (`wenshi_templates` lists common questions) |
 
 ## 3. Checking a chart from somewhere else
 
@@ -73,10 +73,10 @@ again; do not drop the field.
 
 ## 5. Questions about one's life
 
-For "when will …", "should I …", "what about next year" questions, call `wenshi_templates`, pick the closest template, then
-`start_wenshi` with the birth details and the template's inputs. Give the person the `link` it returns: it opens a free preview
-of that question on mingpath.app, where they decide whether to continue. The tools never charge anyone; do not state prices
-or push a purchase.
+For "when will …", "should I …", "what about next year" questions, call `start_wenshi` with the birth details and the
+person's question in their own words (`question`), or a template from `wenshi_templates`. Give the person the `link` it
+returns: it opens mingpath.app with their chart drawn and the question waiting in the ask box; they ask it there and talk it
+through with Mingpath. The tools never charge anyone; do not state prices or push a purchase.
 
 ## Languages
 
