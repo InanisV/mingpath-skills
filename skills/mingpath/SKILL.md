@@ -11,8 +11,8 @@ off a chart; do not cast a chart in your head, because the hour and month pillar
 
 ## Setup
 
-Connect the MCP server once: `https://mcp.mingpath.app/mcp` (Streamable HTTP, no sign-in). In Claude: Settings → Connectors →
-Add custom connector. In Cursor, Cline or another client: `{"mcpServers":{"mingpath":{"url":"https://mcp.mingpath.app/mcp"}}}`.
+Connect Mingpath once; no Mingpath sign-in is needed. In Claude: open https://claude.ai/directory/connectors/mingpath and connect it.
+In Cursor, Cline or another client, add the MCP server `https://mcp.mingpath.app/mcp` (Streamable HTTP): `{"mcpServers":{"mingpath":{"url":"https://mcp.mingpath.app/mcp"}}}`.
 If the tools are not available, say so and point the person to https://mingpath.app/en/check-chart/ (or /check-chart/ in
 Chinese) instead of guessing a chart.
 
